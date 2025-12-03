@@ -1,0 +1,17 @@
+### YN interaction channels.
+
+## Q=0 coupled channels.
+1: lambda n
+2: sigma0 n
+3: sigma- p
+
+## Q=+1 coupled channels.
+4: lambda p
+5: sigma+ n
+6: sigma0 p
+
+## Q=+2 single channel.
+7: sigma+ p
+
+## Q=-1 single channel.
+8: sigma- n
